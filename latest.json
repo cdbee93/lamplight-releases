@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0",
-  "notes": "The first version.",
-  "pub_date": "2026-12-28T22:36:29Z",
+  "version": "0.1.1",
+  "notes": "Novel details can be changed at any time: click the novel's name.",
+  "pub_date": "2026-12-28T22:54:08Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNc3lyajBKUjVuanVWWlFueERoRmhPZmt3aGgvdE9tam1qQUhJQ1JSMk5rWEZMR0tTQXp3cVpxbEZWcURTVzRmOEF1S09lN2hSaTdybXFmcmFFYThBUHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk1NTIyCWZpbGU6TGFtcGxpZ2h0XzAuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMAoxMVIvWGgzdU9USWNnTjdTeFpaTFc2cVc3M0RqMERMSWkwYWRiZDBxbHcrdDRpRG5oN0xJcFlOOGU0ZzRaN0xTeUplWW53T0pIM1lueUJpclRnKy9Cdz09Cg==",
-      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.1.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczQwcEFHS1NIZTQvVGFKa01QRDhkajRIY0ZkS0U0SmZNWlJjdUl5SXdsTzkvdkFRSEpyUXV2V0ZrNWJrV3lVUGpGN21PWElrM3dFbFFNSUNaSXRvY3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk4MzY1CWZpbGU6TGFtcGxpZ2h0XzAuMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMQpKd25mblAzc3IrRmRjUGFQdW1za2gzbHpXVXA0c3NCY2ZIODY4Ly9LN2dKaFN4OHJyTDZ1Q3JnVWRYN3ovekVpMDFwTTJSQnQ2Y1dOeThFbElreEpCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.1.1_x64-setup.exe"
     }
   }
 }
