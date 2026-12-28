@@ -1,11 +1,11 @@
 {
-  "version": "0.1.3",
-  "notes": "Mind Maps: a + button and calmer themes. Timeline: a clear Delete event button.",
-  "pub_date": "2026-12-28T23:15:03Z",
+  "version": "0.1.4",
+  "notes": "Click Manuscript to see your chapters as pages. Drag chapters and scenes to move them.",
+  "pub_date": "2026-12-28T23:24:59Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczF5Vnc4aUtDZGV5U29PMWZkTTgyMkVGd0RUUXZnNmpWQ1o2REJPRUl2VFdhSFdWalpRVjlXbG1tcno4Y3p4dEVIeUxNckpXempqZ1FGL0hMTWRVY2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk5NTk0CWZpbGU6TGFtcGxpZ2h0XzAuMS4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMwo3d1B5Q3R4Z0FTSWVmQWFBZDl0Q2JZZUcyZmJvOVYraDJyby8wWXFGTGcwUkQ5TDBYMEpiSkZhNW5qTmVtaGF2Q2I2MmVqelhEVTFlaUgxU2daUWhBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.1.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczJrWWFPcHp5aVJMT21EZEwzaUEvUytDNnJLdEpad1Zxa3RIa0JkNGwwbElVTVpOU1hFWWZRSmxIYWQrSE45UVhOYm4vaWZubmpKclNNRUlKRmQyVmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAwMjI0CWZpbGU6TGFtcGxpZ2h0XzAuMS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNApNUjY1Mis3dUluQWY1OGkxbGtGeEhiL3EyaDRza0IxU0h0MGpuZFJYRkVVeWUrR1RmL2FvK25pdy9aRENPVGFDWC8vbGNpTVI5MTF2TzkyYXgrcXVEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.1.4_x64-setup.exe"
     }
   }
 }
