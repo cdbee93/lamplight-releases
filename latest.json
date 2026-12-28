@@ -1,11 +1,11 @@
 {
-  "version": "0.1.4",
-  "notes": "Click Manuscript to see your chapters as pages. Drag chapters and scenes to move them.",
-  "pub_date": "2026-12-28T23:24:59Z",
+  "version": "0.1.5",
+  "notes": "One menu on the left with a scratchpad, markup while you type, and export to Word, PDF and Markdown.",
+  "pub_date": "2026-12-28T23:46:15Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczJrWWFPcHp5aVJMT21EZEwzaUEvUytDNnJLdEpad1Zxa3RIa0JkNGwwbElVTVpOU1hFWWZRSmxIYWQrSE45UVhOYm4vaWZubmpKclNNRUlKRmQyVmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAwMjI0CWZpbGU6TGFtcGxpZ2h0XzAuMS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNApNUjY1Mis3dUluQWY1OGkxbGtGeEhiL3EyaDRza0IxU0h0MGpuZFJYRkVVeWUrR1RmL2FvK25pdy9aRENPVGFDWC8vbGNpTVI5MTF2TzkyYXgrcXVEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.1.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNcy9pdnpranp0eWlUL0pESTQvdU5FcFZGM1NWUGVremlXR1RMR0N0bEp3cnFZeHVLOC9DOG5Qc1p3U21haGpyRmxneHBDdC9iZWtFSFJBYjVqdExWSVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAxNDk3CWZpbGU6TGFtcGxpZ2h0XzAuMS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNQpMZXBkK012aFZnMUxuZ3dJODF3K0JPSG91dEI5anJBR1N4SUZjRXE5OVhzR2FDWXpBZDdWUk1ZaXhtMU9WWDR6N2pkazJDRVI2QUtZNG5WRldycnpBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.1.5_x64-setup.exe"
     }
   }
 }
