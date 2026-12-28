@@ -1,11 +1,11 @@
 {
-  "version": "0.1.5",
-  "notes": "One menu on the left with a scratchpad, markup while you type, and export to Word, PDF and Markdown.",
-  "pub_date": "2026-12-28T23:46:15Z",
+  "version": "0.1.6",
+  "notes": "One menu on the left with a scratchpad, markup while you type, export to Word, PDF and Markdown, and short stories.",
+  "pub_date": "2026-12-28T23:51:12Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNcy9pdnpranp0eWlUL0pESTQvdU5FcFZGM1NWUGVremlXR1RMR0N0bEp3cnFZeHVLOC9DOG5Qc1p3U21haGpyRmxneHBDdC9iZWtFSFJBYjVqdExWSVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAxNDk3CWZpbGU6TGFtcGxpZ2h0XzAuMS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNQpMZXBkK012aFZnMUxuZ3dJODF3K0JPSG91dEI5anJBR1N4SUZjRXE5OVhzR2FDWXpBZDdWUk1ZaXhtMU9WWDR6N2pkazJDRVI2QUtZNG5WRldycnpBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.1.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczk5SFZISDd0R01YeWpTemsycXM3Y01vS0w2aWFZTHdCMWpkanFGdFJUdXRYYzh6N2taV0t0NU1QWitwNTFTQXNiT2htVklnOFZNL2FuRzB3WkVUcUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAxODAwCWZpbGU6TGFtcGxpZ2h0XzAuMS42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNgpoc0MyUnZud2xUL3dmRVFEOVNxRnVhek9MREFzc3dqdnIzd25Fc1JxSkZ4TjQ4YlBRQ252d2xyeHYrVzl1ZU1laUxxWHRtUGcxNWw1QWpMZVJHVm1CUT09Cg==",
+      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.1.6_x64-setup.exe"
     }
   }
 }
