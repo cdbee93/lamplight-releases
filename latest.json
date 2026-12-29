@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
-  "notes": "Sync through your own Google Drive: write offline on several computers, and Lamplight brings the novels together when you're back online. If a chapter changed on both, both versions are kept. Turn it on in Settings.",
-  "pub_date": "2026-12-29T08:06:39Z",
+  "version": "0.2.1",
+  "notes": "Right-click selected text to cut, copy, paste, take a snapshot or change its look. All shortcuts in one list: press F1. Shorter novel menu at the bottom left.",
+  "pub_date": "2026-12-29T12:02:46Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNc3dEcjZ3N1lPUjdRMityQTRSWWFSSzk0NnNOdVdkem5wbTNVcVp1bkJlM3IxM2FNQ3EyV3c3L0hmaEdVOVhlNWtYam1abmZzVXF6RmhTS2RzR1o2QXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTMxMDcxCWZpbGU6TGFtcGxpZ2h0XzAuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMApRdDRiR3I3K0ZOaGduSHNFV2pjSmdER0JrNTYwc01kK2xQU0wwQStxRmVBSnMvdGkyOGVjL2wvclRVSGh4aXBkTmQrOEZFQjNzRlRTSFgrNy9lallBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczJaU094OS9RQVAwYTkxTU9RQ1ZyNXdHSTJNRzA4cGxZL25lRVd1TndqZkdaSE42TWE4TDh4ODV0ZWhmN2wvZzFCdE1VYVpWRE9ldk0ydkJtRmNrSUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ1NjQzCWZpbGU6TGFtcGxpZ2h0XzAuMi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMQpkMFZ5MmllL1hLL1Q2NTVxai9MNzdPMkk0RHZVR2F0WDNhSlA0V3VxQm5aVVVVQjZCN044cUpRVXNCM0lXaGExSjVCU2VwMS8zWDJ0YWRzbTdXVEFEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.2.1_x64-setup.exe"
     }
   }
 }
