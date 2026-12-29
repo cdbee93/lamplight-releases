@@ -1,11 +1,11 @@
 {
-  "version": "0.5.0",
-  "notes": "Front matter above and back matter below your chapters, with the usual pages ready to add. Exporting the novel puts them in the right place.",
-  "pub_date": "2026-12-29T13:18:43Z",
+  "version": "0.5.1",
+  "notes": "Mind Maps: hold Shift while you drag a theme, and its words come along.",
+  "pub_date": "2026-12-29T13:28:48Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczFoYnlzcGdNMWJyN3BGL2czNUY3RTZtbCtaWTVWakpvaUpIdmNTWkt5TjNXd28yZVkzTUJ0NzF3dDNSOElVQStIdjNCMm1XVTA1ZmlWa1FKTXJWemdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUwMTk4CWZpbGU6TGFtcGxpZ2h0XzAuNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMApqd1BVcVU2T242STJDT1BxV2ZodERmaUoyd3hZVUVEeG9TUDRNUk5FZ2NaVC8vK2FEQUhCL1FzUUkyNUJpMC9UeGNGb1FNelBUaFd3U2hjRGRmZzREQT09Cg==",
-      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczhLMVF1Z0RjbUNuMTFnVHFUOHlYcC9UWjh2QitsMFhSYUV3cXRoRDVSVFUzTlZyYU9IN2lvODQ1NHAzSVZuLzJic2w1TUFtSlVyWVpDL091clRmUXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUwODIzCWZpbGU6TGFtcGxpZ2h0XzAuNS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMQpSQzB2SXVZcUJZWVRkOGV6MFBIL3BQZ2ovK2lrOUV3a3o2MStWMnZhRmFRdGU2R2VBV3IzV09ZaVQxMnhIN1MydmlDV1QzZTdMNFc5N042cWdZSFFDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.5.1_x64-setup.exe"
     }
   }
 }
