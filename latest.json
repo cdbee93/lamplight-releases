@@ -1,11 +1,11 @@
 {
-  "version": "0.5.1",
-  "notes": "Mind Maps: hold Shift while you drag a theme, and its words come along.",
-  "pub_date": "2026-12-29T13:28:48Z",
+  "version": "0.5.2",
+  "notes": "What's new: a list of everything that was added, version by version, under updates in Settings.",
+  "pub_date": "2026-12-29T13:40:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczhLMVF1Z0RjbUNuMTFnVHFUOHlYcC9UWjh2QitsMFhSYUV3cXRoRDVSVFUzTlZyYU9IN2lvODQ1NHAzSVZuLzJic2w1TUFtSlVyWVpDL091clRmUXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUwODIzCWZpbGU6TGFtcGxpZ2h0XzAuNS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMQpSQzB2SXVZcUJZWVRkOGV6MFBIL3BQZ2ovK2lrOUV3a3o2MStWMnZhRmFRdGU2R2VBV3IzV09ZaVQxMnhIN1MydmlDV1QzZTdMNFc5N042cWdZSFFDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.5.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNc3llaE5KeWI4alJLN1ZPU1NiL1U0dC82elRneTFXYkRhTjN1MlJIS1ltVGpvWm5xR3R2VHpTZE5ibUhGZFh5MVBoTjlMeGViWldCem4vRU1JM3BidndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUxNDk3CWZpbGU6TGFtcGxpZ2h0XzAuNS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMgpXOHFyYTNMTzFrUDhJNDlPeWZvVHE2dkFCZ3I0NXZNMDlYZlVLNHlKdWRjdFJRaGF3S1ltSmVBSUZvUkZoWHhCZjVBeHBMOENwVW9XaVlSWFJRSmVDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.5.2_x64-setup.exe"
     }
   }
 }

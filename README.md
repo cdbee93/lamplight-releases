@@ -2,4 +2,4 @@
 
 Installers for Lamplight, a quiet novel-writing app for Windows.
 
-[Download version 0.5.1](https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.5.1_x64-setup.exe)
+[Download version 0.5.2](https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.5.2_x64-setup.exe)
