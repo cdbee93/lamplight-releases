@@ -1,11 +1,11 @@
 {
-  "version": "0.7.0",
-  "notes": "Choose the folder where your writing is kept. Each novel's folder now has its title.",
-  "pub_date": "2026-12-29T14:46:03Z",
+  "version": "0.8.0",
+  "notes": "A spell-checker for American English, everywhere you type. Your characters and places are never marked.",
+  "pub_date": "2026-12-29T14:57:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNcyswYktCOWVqL2U4bDNGRnpJM0QwZmVjY2g4RVJ2aGtYemFpTm1Jb3NIOWNNdHRlUDc5YVJjSzJUZzNBRmh0anBRbVFCei9ZNFNZazJGaWovSnV2cndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU1MDUzCWZpbGU6S3VubHVuXzAuNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMApzbXdYS3AveVdFNnZJQzZyRW5kUUVWTGRDM3ZJZXdhRURrcVd2T0xkb3NNZ1NnN1kwRVp2VmVyb09oMHlEaTVQaGxxdnJZVlM0bFN6YmlsQXJJREFCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Kunlun_0.7.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczdqR0h4ZXRDM1B4VjNtUmVpNDJZSy82MnNkNVlQRWYwcHhncm5OcE5QVmpSaUFKdHhOZkZ5b2M2UkYvdWEranc2emFlNHNiVGlEZVduRGpma2ExRmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU1ODc4CWZpbGU6S3VubHVuXzAuOC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguMApSQThwY2lGT1hnSGFLdGFrWFY3R1pJRm1zZUgxVGpQc3JWVy9lNGdFcHRya29ZR211TTN3djNGNnRHcmlHWk5FdFhkWFVlRVhEYi9LL3QwRWd3RmZBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Kunlun_0.8.0_x64-setup.exe"
     }
   }
 }
