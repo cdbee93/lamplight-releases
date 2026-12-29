@@ -1,11 +1,11 @@
 {
-  "version": "0.9.0",
-  "notes": "Mind Maps: longer notes fold to one line with a name, and open beside the map.",
-  "pub_date": "2026-12-29T15:09:25Z",
+  "version": "0.9.1",
+  "notes": "The spell-checker knows far more words. Mind Maps: a right-click menu for every word.",
+  "pub_date": "2026-12-29T17:02:38Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczhKUTBzSjhWM0Rzb1ZyYkpsakVLS2dYUnpldzZzOEwzaHVqdDNUa3I5RWI2MHdMc0RuOEZoQjdTMll6dStHbWlERUFNSUQxNTlmRVc4aXQ3OHgrZXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU2ODA3CWZpbGU6S3VubHVuXzAuOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMApmY0ZJckFDYTRFMWFiVlFRSEVIRU9mZk8rL3dhMGRJSFhrQXo3U2FiYXJjaUtIS0pFR0Y2ZXpENzJtYVI4SFdLUFI5RG1CWWZDSVlBd1o1TFRuQVpEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Kunlun_0.9.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczYzeFp4Tzg2aFJ3WXViby8vV211bHg3ZysrTlg0K1FhcXNWTm8waUxad0g1Syt6V3J1SXI5czRaMDBTZmRpdHZuWStnZTBTeW55ZUgwWjJ2bkJPVWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTYzNTkxCWZpbGU6S3VubHVuXzAuOS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMQpuRlMxb1lkNjhDRnRVK2g1cE5DZ3c1ZG9jNEtiTDlLaGFDUXYya3BrUCtkSk5MOVNDb0pQR202NkszTnNLYVZXcE16cFl2VTFxWlFuL1lzdkhBaGpDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Kunlun_0.9.1_x64-setup.exe"
     }
   }
 }
