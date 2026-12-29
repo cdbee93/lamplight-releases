@@ -1,11 +1,11 @@
 {
-  "version": "0.5.2",
-  "notes": "What's new: a list of everything that was added, version by version, under updates in Settings.",
-  "pub_date": "2026-12-29T13:40:06Z",
+  "version": "0.6.0",
+  "notes": "The app is now called Kunlun. Your novels move along by themselves to Documents\\Kunlun, and older files still open.",
+  "pub_date": "2026-12-29T13:52:25Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNc3llaE5KeWI4alJLN1ZPU1NiL1U0dC82elRneTFXYkRhTjN1MlJIS1ltVGpvWm5xR3R2VHpTZE5ibUhGZFh5MVBoTjlMeGViWldCem4vRU1JM3BidndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUxNDk3CWZpbGU6TGFtcGxpZ2h0XzAuNS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMgpXOHFyYTNMTzFrUDhJNDlPeWZvVHE2dkFCZ3I0NXZNMDlYZlVLNHlKdWRjdFJRaGF3S1ltSmVBSUZvUkZoWHhCZjVBeHBMOENwVW9XaVlSWFJRSmVDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.5.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNcysvWGlQaFR6OGx3M3pkZlRhQ1l3RnF3YUtkN3VCNk4yeVN6cGd2NmpBTEJ2UVEyOWhHNE02SENrZExBRmY5L0FNSXV5b0pqNVVUK2lWeTV1QUNEOEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUyMDkxCWZpbGU6S3VubHVuXzAuNi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMApEd21XUXpLYzhvZm1ra3Evd2V5VDViQlZ0YVBySHJScVBrZGUzQy9SM2xJR1M4SDZZZUxOVWhSL0pSa20vNzRCNjJlZGVBVEE3a3RValFVTlQ2Q2REQT09Cg==",
+      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Kunlun_0.6.0_x64-setup.exe"
     }
   }
 }

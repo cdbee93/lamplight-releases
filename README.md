@@ -1,5 +1,5 @@
-# Lamplight
+# Kunlun
 
-Installers for Lamplight, a quiet novel-writing app for Windows.
+Installers for Kunlun, a quiet novel-writing app for Windows.
 
-[Download version 0.5.2](https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.5.2_x64-setup.exe)
+[Download version 0.6.0](https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Kunlun_0.6.0_x64-setup.exe)
