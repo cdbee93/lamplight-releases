@@ -1,11 +1,11 @@
 {
-  "version": "0.1.8",
-  "notes": "Undo now keeps everything you wrote since. Folders and characters can't get lost inside a chapter. Name a chapter, press Enter, and write. Shorter settings.",
-  "pub_date": "2026-12-29T00:37:16Z",
+  "version": "0.1.9",
+  "notes": "Chapter drafts: start a new blank draft with the old one in gray beside it, look through a chapter's history, compare versions, keep a passage, and find lines you cut.",
+  "pub_date": "2026-12-29T07:36:07Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczNTeFhTMUtORXc1QVh5L3JTTDlZbzQrS1RiNXdUdUdpMUNFUlhobm5LVEJ4aGRGSFB2bmFpdnlscmxTUU5CZnFvR2V5Uk9aTFpDcFVHZGk4ajBFZmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA0NTU3CWZpbGU6TGFtcGxpZ2h0XzAuMS44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOApVS2QvK1lnZUM4eGpoK2lYdFNwQy9WNHhkYkRFNC80NTBmZG9rNmxhWkJyMmU5KzJsWDZzSWlkV1dYeFQyTnA5WkZReVA3eXVYU1VQUUJSeXRVeUpCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.1.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczN2VXNVNUN1RmZNZy8vYkFUSWJnWFR6MmhLd0w5ZEFLQTFaTnRiZkRqREVEL1g1T1l2aUxvTGpzSjNQd0x5a3FQTEpSSVBRemU5T21CWXVPV1lWSFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI5NjI1CWZpbGU6TGFtcGxpZ2h0XzAuMS45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOQpMQzRsQTRkSy9vdFhMeWJ6TWZkSDlxZWNDUDBFb3NBNXRNVytQenR2MFJCQWJ1NE4yNTEzQVpFb3MyL0IxWFZNMVdpUzdBSGU4VG1tdi81VXdMT2hEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.1.9_x64-setup.exe"
     }
   }
 }
