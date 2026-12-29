@@ -1,11 +1,11 @@
 {
-  "version": "0.4.0",
-  "notes": "Tags in your own colors, Ctrl+F for this page or everywhere, thoughts on a passage, notes beside the text, one place for everything deleted, and Compare. New backup and restore behind the shield, with one project file per novel.",
-  "pub_date": "2026-12-29T12:45:31Z",
+  "version": "0.4.1",
+  "notes": "Delete old drafts, older versions, snapshots and cut lines right where they are shown. They go to Deleted, where you can put them back.",
+  "pub_date": "2026-12-29T12:59:38Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNc3dPTXErd0RFNHJNTlhEWmNJMUF0bXhCczd6N2dtNFEwMjVzS3dhYy9YSlhuSFhmQU05YXNoMjUzZmhyMzI1ekZzTERMRUszOURia0xrNmlJb24xd0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ3OTY4CWZpbGU6TGFtcGxpZ2h0XzAuNC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMApsbUh2STlVYWJGeFZWWWtYN1NpQUg0b1dpMFRuYTVtbk1LOXYvY1B6TUJJRGJBRXdhenRvWGlmRC9SRThkazJrNDJMNjVKc0owSXlBOHR4Zk5ESy9BUT09Cg==",
-      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczBQbTBmWFk4OFJBSzVKMU43SlRYQmdJbWwzekJveW1MYWtzektuaGgybS9jenFOZzM0dkVvU3paUnREZjQ2UG9FRUJzVnZDVkxpQnNjS0cvQ00rT0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ5MDc1CWZpbGU6TGFtcGxpZ2h0XzAuNC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMQovN3FvZVpJU2RadjI5SHQ1bHVkeDdLTndCdWtwQTJhL1NKZHF2N3VCZk45KzNpZjJnNXlRY2FXS1QzbjJGODIxZlZzMzkzdi9vMzllOVVaRlRRUGFBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.4.1_x64-setup.exe"
     }
   }
 }
