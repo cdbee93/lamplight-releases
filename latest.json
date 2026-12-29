@@ -1,11 +1,11 @@
 {
-  "version": "0.1.7",
-  "notes": "Right-click the timer to set the sprint, the break and how many sprints run in a row.",
-  "pub_date": "2026-12-29T00:17:30Z",
+  "version": "0.1.8",
+  "notes": "Undo now keeps everything you wrote since. Folders and characters can't get lost inside a chapter. Name a chapter, press Enter, and write. Shorter settings.",
+  "pub_date": "2026-12-29T00:37:16Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNc3psSU90V1pvU2xJbDJwY29ueWtjeEFxRklLampzdTJMS2RpN3dqbGU4dk83aDBZUlg5QUJyZ2JibmpYZ0N1YkxiWkFoK1NQUjNFNnA3OUJyd0IyaEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAzMzczCWZpbGU6TGFtcGxpZ2h0XzAuMS43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNwo2UlIxTWw4ckJaSVJwWTVtN1QvZmp0QU1BS0F3aklvcU9YenV6ZjI4OWxrR3RhWXdEMzdYU1Nmb0lNTm13WWltWUFtYWZwSEUwQVJ5eEErRUl4TGNDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.1.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczNTeFhTMUtORXc1QVh5L3JTTDlZbzQrS1RiNXdUdUdpMUNFUlhobm5LVEJ4aGRGSFB2bmFpdnlscmxTUU5CZnFvR2V5Uk9aTFpDcFVHZGk4ajBFZmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA0NTU3CWZpbGU6TGFtcGxpZ2h0XzAuMS44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOApVS2QvK1lnZUM4eGpoK2lYdFNwQy9WNHhkYkRFNC80NTBmZG9rNmxhWkJyMmU5KzJsWDZzSWlkV1dYeFQyTnA5WkZReVA3eXVYU1VQUUJSeXRVeUpCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.1.8_x64-setup.exe"
     }
   }
 }
