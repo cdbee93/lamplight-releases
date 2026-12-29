@@ -1,11 +1,11 @@
 {
-  "version": "0.2.1",
-  "notes": "Right-click selected text to cut, copy, paste, take a snapshot or change its look. All shortcuts in one list: press F1. Shorter novel menu at the bottom left.",
-  "pub_date": "2026-12-29T12:02:46Z",
+  "version": "0.4.0",
+  "notes": "Tags in your own colors, Ctrl+F for this page or everywhere, thoughts on a passage, notes beside the text, one place for everything deleted, and Compare. New backup and restore behind the shield, with one project file per novel.",
+  "pub_date": "2026-12-29T12:45:31Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczJaU094OS9RQVAwYTkxTU9RQ1ZyNXdHSTJNRzA4cGxZL25lRVd1TndqZkdaSE42TWE4TDh4ODV0ZWhmN2wvZzFCdE1VYVpWRE9ldk0ydkJtRmNrSUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ1NjQzCWZpbGU6TGFtcGxpZ2h0XzAuMi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMQpkMFZ5MmllL1hLL1Q2NTVxai9MNzdPMkk0RHZVR2F0WDNhSlA0V3VxQm5aVVVVQjZCN044cUpRVXNCM0lXaGExSjVCU2VwMS8zWDJ0YWRzbTdXVEFEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.2.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNc3dPTXErd0RFNHJNTlhEWmNJMUF0bXhCczd6N2dtNFEwMjVzS3dhYy9YSlhuSFhmQU05YXNoMjUzZmhyMzI1ekZzTERMRUszOURia0xrNmlJb24xd0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ3OTY4CWZpbGU6TGFtcGxpZ2h0XzAuNC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMApsbUh2STlVYWJGeFZWWWtYN1NpQUg0b1dpMFRuYTVtbk1LOXYvY1B6TUJJRGJBRXdhenRvWGlmRC9SRThkazJrNDJMNjVKc0owSXlBOHR4Zk5ESy9BUT09Cg==",
+      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Lamplight_0.4.0_x64-setup.exe"
     }
   }
 }
