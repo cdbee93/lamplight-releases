@@ -1,11 +1,11 @@
 {
-  "version": "0.13.0",
-  "notes": "A readable copy of every novel in Markdown files, new streak rules with words or minutes, and timelines that fold out in the menu.",
-  "pub_date": "2027-01-02T00:03:02Z",
+  "version": "0.13.1",
+  "notes": "The Backups folder stays short: one zip a day for a week, then one a month.",
+  "pub_date": "2027-01-02T01:43:38Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczZzN0s1dEdhREovS3J0V29CRU80UitXeXVoZ0xTTGVXWklGRVhGVHo3RmdFbnI2a0Y5SFRjUFJXd2YvMFBMS29BZXNGZ0psOXdlamhkQlZRV2RHZ0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQ3NjQxCWZpbGU6S3VubHVuXzAuMTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4wCndJMEJCN2JiVUZRSEN2ak43Zlh5UU5sb3IyeHdPUU84bG1DenpzVmdkd2lkU25QU2ZGSmk1QURWUmZNZ2ZTbThHK1hYR3NNR0NaVlZpZGNoUGZGOUR3PT0K",
-      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Kunlun_0.13.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNc3dieGxURHVnb1VmRVpiTFZzM3J6UTRVbndWTkZKY3lscnJvbEIveHpqSU5ocGxIOTF0aVVQMFpwVjQrTHJjcTVuUHdCcXBLT0NmRXhtdSsvcEcyTUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODUzOTEzCWZpbGU6S3VubHVuXzAuMTMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4xClZWUTV4VE9IMmRvbThRMEtHdDJvcCsxa1NZUzVLbWZxOUZPamNVQnFsWk1wZUVlajB0dko4Q1dCT2tOOERSc3lySHorZkxCcnVGNzdWM2U1cjV1dkRRPT0K",
+      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Kunlun_0.13.1_x64-setup.exe"
     }
   }
 }
