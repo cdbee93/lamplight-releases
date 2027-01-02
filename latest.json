@@ -1,11 +1,11 @@
 {
-  "version": "0.11.0",
-  "notes": "The timeline works like post-its, with threads between events, lines for characters, and several timelines in one novel.",
-  "pub_date": "2026-12-30T23:41:49Z",
+  "version": "0.13.0",
+  "notes": "A readable copy of every novel in Markdown files, new streak rules with words or minutes, and timelines that fold out in the menu.",
+  "pub_date": "2027-01-02T00:03:02Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczhmS3E0SHlPN1lGeXZsYmE5M3BiRnZkNENycUhjcEIvU2MzT3pBUGNQcVUrbHFCbFhVSFJEclRwbXFsMkpmcFlrWmIxV2ZsalB0TmpzTkdnY1V3VHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjczODk2CWZpbGU6S3VubHVuXzAuMTEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMS4wCkpwcmRydUxxTUFoSDBISW9mRnJUN0lDcDBZaDBXQUlBamFtK1dBVUVWQXpaYVpKT2VrbXZnZ3FyR21LOEZFYS9Fa3pLRVE5ZXJOZE9UWnVBYUY3QkJBPT0K",
-      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Kunlun_0.11.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOG4rb013emFNczZzN0s1dEdhREovS3J0V29CRU80UitXeXVoZ0xTTGVXWklGRVhGVHo3RmdFbnI2a0Y5SFRjUFJXd2YvMFBMS29BZXNGZ0psOXdlamhkQlZRV2RHZ0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQ3NjQxCWZpbGU6S3VubHVuXzAuMTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4wCndJMEJCN2JiVUZRSEN2ak43Zlh5UU5sb3IyeHdPUU84bG1DenpzVmdkd2lkU25QU2ZGSmk1QURWUmZNZ2ZTbThHK1hYR3NNR0NaVlZpZGNoUGZGOUR3PT0K",
+      "url": "https://raw.githubusercontent.com/cdbee93/lamplight-releases/main/Kunlun_0.13.0_x64-setup.exe"
     }
   }
 }
